@@ -1,6 +1,8 @@
-# Resin releases
+# Resin releases — archived
 
-Public macOS release artifacts for [Resin](https://resin.fyi).
+Resin release binaries now live alongside the Homebrew formula in
+[`chickengods/homebrew-tap`](https://github.com/chickengods/homebrew-tap/releases).
+This repository is retained only so existing release URLs continue to work.
 
 ## Install
 
@@ -8,18 +10,4 @@ Public macOS release artifacts for [Resin](https://resin.fyi).
 brew install chickengods/tap/resin
 ```
 
-The Homebrew formula selects the Apple Silicon or Intel archive automatically.
-
-## Verify an archive
-
-Each release includes `checksums.txt` and `build-info.json`. From a directory
-containing the downloaded release files:
-
-```sh
-shasum -a 256 -c checksums.txt
-```
-
-## Signing status
-
-The current public preview is unsigned and not Apple-notarized. This repository
-contains binaries and release metadata only; it does not contain Resin source code.
+The formula selects the Apple Silicon or Intel archive automatically.
